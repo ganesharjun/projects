@@ -1,0 +1,48 @@
+type User @table {
+  email: String!
+  passwordHash: String!
+  createdAt: Timestamp!
+  firstName: String
+  lastName: String
+  shippingAddress: String
+  billingAddress: String
+  phoneNumber: String
+}
+
+type Shoe @table {
+  name: String!
+  brand: String!
+  description: String!
+  price: Float!
+  createdAt: Timestamp!
+  imageUrl: String
+  material: String
+  style: String
+  gender: String
+}
+
+type Variant @table {
+  shoe: Shoe!
+  color: String!
+  size: String!
+  stockQuantity: Int!
+  createdAt: Timestamp!
+  updatedAt: Timestamp!
+  variantImageUrl: String
+}
+
+type Order @table {
+  user: User
+  orderDate: Timestamp!
+  totalAmount: Float!
+  shippingAddress: String!
+  billingAddress: String!
+  orderStatus: String!
+}
+
+type OrderItem @table {
+  order: Order!
+  variant: Variant!
+  quantity: Int!
+  priceAtPurchase: Float!
+}

@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b002e3b8.css",
+    "main.js": "/static/js/main.544b1212.js",
+    "static/js/453.9799b89c.chunk.js": "/static/js/453.9799b89c.chunk.js",
+    "static/media/errorimg3.gif": "/static/media/errorimg3.0805ecbafc320a87053d.gif",
+    "static/media/shoebanner2.jpg": "/static/media/shoebanner2.1ab9e8717f1e18913f45.jpg",
+    "index.html": "/index.html",
+    "main.b002e3b8.css.map": "/static/css/main.b002e3b8.css.map",
+    "main.544b1212.js.map": "/static/js/main.544b1212.js.map",
+    "453.9799b89c.chunk.js.map": "/static/js/453.9799b89c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b002e3b8.css",
+    "static/js/main.544b1212.js"
+  ]
+}
